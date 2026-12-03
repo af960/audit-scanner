@@ -1,0 +1,14 @@
+# Тестовые файлы, которые генерирует программа
+test_transactions.csv
+audit_report.txt
+
+# Системные файлы Mac
+.DS_Store
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Виртуальное окружение
+venv/
+.venv/
