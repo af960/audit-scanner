@@ -16,7 +16,7 @@ class AuditApp(QWidget):
         self.initUI()
 
     def initUI(self):
-        self.setWindowTitle('Sber Audit Scanner')
+        self.setWindowTitle('Data Audit Scanner')
         self.resize(1000, 800)
         
         # ==========================================
