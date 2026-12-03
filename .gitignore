@@ -1,18 +1,18 @@
+# Тестовые файлы, которые генерирует программа
+test_transactions.csv
+*.xlsx
+
+# Системные файлы Mac
+.DS_Store
+
+# Виртуальное окружение
+venv/
+.venv/
+
 # Служебные файлы Python
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Виртуальное окружение
-venv/
-env/
-
-# Тестовые файлы (они генерируются заново)
-test_transactions.csv
-*.xlsx
-
 # Кэш тестов
 .pytest_cache/
-
-# Системные файлы Mac
-.DS_Store
