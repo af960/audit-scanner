@@ -1,0 +1,30 @@
+QWidget {
+    background-color: #F4F6F8; 
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+QFrame#header_frame {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid #E1E4E8;
+}
+QPushButton {
+    background-color: #21A038; 
+    color: #FFFFFF; 
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+}
+QPushButton:hover { background-color: #1B862E; }
+QPushButton:pressed { background-color: #146823; }
+QPushButton:disabled { background-color: #E4E6EB; color: #A0A0A0; }
+QTextEdit {
+    background-color: #1E1E1E; 
+    color: #D4D4D4; 
+    border-radius: 8px;
+    padding: 15px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 13px;
+    border: 1px solid #333333;
+}
