@@ -1,5 +1,5 @@
 import sys
-from PyQt5.QtWidgets import QApplication
+from PySide6.QtWidgets import QApplication
 from src.audit_scanner.ui.main_window import AuditApp
 
 if __name__ == '__main__':
@@ -7,4 +7,4 @@ if __name__ == '__main__':
     app.setStyle("Fusion")
     window = AuditApp()
     window.show()
-    sys.exit(app.exec_())
+    sys.exit(app.exec())

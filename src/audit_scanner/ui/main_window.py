@@ -1,9 +1,9 @@
 import time
 import pandas as pd
 from pathlib import Path
-from PyQt5.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QPushButton, 
+from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QPushButton, 
                              QTextEdit, QFileDialog, QMessageBox, QLabel, QFrame)
-from PyQt5.QtGui import QFont
+from PySide6.QtGui import QFont
 
 from ..core import audit_engine
 from ..data.generator import generate_transactions
@@ -37,7 +37,7 @@ class AuditApp(QWidget):
         
         text_layout = QVBoxLayout()
         title = QLabel('Аудит-Сканер транзакций')
-        title.setFont(QFont('Segoe UI', 20, QFont.Bold))
+        title.setFont(QFont('Segoe UI', 20, QFont.Weight.Bold)) 
         title.setStyleSheet("color: #1E1E1E; background-color: transparent;") # Темный текст, прозрачный фон
         text_layout.addWidget(title)
         
