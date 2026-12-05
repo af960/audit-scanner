@@ -1,13 +1,23 @@
-# Тестовые файлы, которые генерирует программа
-test_transactions.csv
-
-# Системные файлы Mac
-.DS_Store
-
-# Виртуальное окружение
+# --- Python ---
 .venv/
-
-# Служебные файлы Python
 __pycache__/
 *.py[cod]
-*$py.class
+*.egg-info/
+
+# --- LaTeX (мусор от компиляции) ---
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# --- macOS ---
+.DS_Store
+
+# --- VS Code ---
+.vscode/
+
+# --- Данные и результаты (опционально) ---
+test_transactions.csv
