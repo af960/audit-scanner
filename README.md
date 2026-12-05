@@ -1,6 +1,9 @@
 # 🛡️ Аудит-Сканер транзакций (Audit Scanner)
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![PySide6](https://img.shields.io/badge/PySide6-6.6%2B-green)
+![Pandas](https://img.shields.io/badge/Pandas-2.1%2B-150458)
 
 Инструмент для автоматизации первичных аудиторских процедур и поиска аномалий в выгрузках финансовых данных.
 
