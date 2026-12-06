@@ -1,9 +1,10 @@
 # 🛡️ Аудит-Сканер транзакций (Audit Scanner)
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![Python CI](https://github.com/af960/audit-scanner/actions/workflows/python-ci.yml/badge.svg)](https://github.com/af960/audit-scanner/actions/workflows/python-ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![PySide6](https://img.shields.io/badge/PySide6-6.6%2B-green)
-![Pandas](https://img.shields.io/badge/Pandas-2.1%2B-150458)
+![Pandas](https://img.shields.io/badge/Pandas-2.1%2B-purple)
 
 Инструмент для автоматизации первичных аудиторских процедур и поиска аномалий в выгрузках финансовых данных.
 
@@ -61,16 +62,15 @@
    ```
 4. Запустите приложение из корневой папки проекта:
    ```bash
-   source .venv/bin/activate   # macOS/Linux
-   # .venv\Scripts\activate    # Windows
    python -m src.audit_scanner.main
    ```
 
 ## 🗺️ Планы по развитию (Roadmap)
-* □ Написание Unit-тестов (Pytest) для бизнес-логики аудита.
-* □ Экспорт результатов проверки в красивый Excel-отчет с подсветкой строк.
-* □ Добавление визуализации Закона Бенфорда (график распределения).
-* □ Подключение к реальным СУБД (PostgreSQL) вместо CSV-файлов.
+
+- [ ] Написание Unit-тестов (Pytest) для бизнес-логики аудита.
+- [ ] Экспорт результатов проверки в Excel-отчёт с подсветкой строк.
+- [ ] Добавление визуализации Закона Бенфорда (график распределения).
+- [ ] Подключение к реальным СУБД (PostgreSQL) вместо CSV-файлов.
 
 ## Лицензия
 
